@@ -1,0 +1,96 @@
+While the original NioTSO codebase has been deprecated, this is here for archival reasons or wish to attempt to build the code.
+
+== Niotso Client ==
+
+{| class="wikitable" border="1"
+|-
+! colspan="3"| Minimum Requirements
+|-
+| Graphics
+| colspan="2"| OpenGL 2.0-capable graphics device (2004+ hardware)
+|-
+| Disk space
+| colspan="2"| &ge; 2.0 GB for game installation, 25MB per client
+|-
+| rowspan="3"| Operating system
+| Windows
+| Windows XP+, with the newest service pack
+|-
+| Linux
+| Any modern popular distro with a modern kernel
+|-
+| Mac
+| Mac OS X 10.0 or higher
+|-
+| rowspan="3"| Audio
+| Windows
+| XAudio2 (Requires latest DirectX runtimes)
+|-
+| Linux
+| PulseAudio
+|-
+| Mac
+| Core Audio
+|}
+
+==== Rationale ====
+Niotso Client will make use of vertex shaders and vertex buffer objects for Hardware T&L, and therefore requires an OpenGL 2.0 graphics device, the specification for which was released on September 7, 2004.
+
+== Niotso Server ==
+{| class="wikitable" border="1"
+|-
+! colspan="3"| Minimum Requirements
+|-
+| rowspan="3"| Operating system
+| Windows
+| Windows XP+, with the newest service pack
+|-
+| Linux
+| Any modern popular distro with a modern kernel
+|-
+| Mac
+| Mac OS X 10.0 or higher
+|-
+| Database
+| colspan="2"| PostgreSQL 9.0+
+|-
+| Bandwidth
+| colspan="2"| To be determined
+|}
+
+==== Rationale ====
+We use PostgreSQL because it is perhaps the most advanced open source SQL database software there is; it provides an official library for server software; and it works on all of our desired operating systems.
+
+== Compiling ==
+{| class="wikitable" border="1"
+|-
+! colspan="3"| Minimum Requirements
+|-
+| Processor
+| colspan="2"| Something modern to profile with
+|-
+| rowspan="3"| Compiler
+| Windows
+| TDM-GCC 4.4.0+, Visual C++ 10.0+ (provided by the free Windows SDK)
+|-
+| Linux
+| GCC 4.4.0+, Clang 3.0+
+|-
+| Mac
+| GCC 4.4.0+, Clang 3.0+
+|-
+| rowspan="3"| IDE<br />(Optional)
+| Windows
+| Code::Blocks 10.0+, Visual Studio 2008+
+|-
+| Linux
+| Code::Blocks 10.0+
+|-
+| Mac
+| Code::Blocks 10.0+, Xcode 2.0+
+|}
+
+==== Rationale ====
+No real reasoning behind these numbers. We won't be using C++11, yet.
+
+{{Niotso}}
