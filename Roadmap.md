@@ -1,17 +1,26 @@
 Welcome to the zTSO roadmap! zTSO is an experimental reimplementation of The Sims Online (TSO) built using the Zig programming language and leveraging NioTSO's C libraries. This document outlines the planned development milestones for the project. Please note that this roadmap serves as a set of guidelines, and the progress and completion of each stage may vary due to the experimental nature and complexity of the project.
+
 ## Goals
 
-### 1. Live Mode Implementation
+### 1. Rewrite NioTSO's Tools and Client
 
-- **Objective:** Implement the core P2P features of live mode, allowing players to create and control their Sims, interact with other players, build homes, and participate in social activities.
+- **Objective:** Rewrite the original tools and simulated client loading screen provided by NioTSO in Zig, utilizing available libraries and ensuring compatibility with the zTSO project.
+- **Key Components:**
+  - Rewriting essential tools for game data manipulation.
+  - Implementing a simulated client loading screen to enhance the player experience during game startup.
+- **Status:** In Progress
+
+### 2. Live Mode Implementation
+
+- **Objective:** Implement the core features of live mode, allowing players to create and control their Sims, interact with other players, build homes, and participate in social activities.
 - **Key Features:**
   - Sim creation and customization.
   - Social interactions between Sims controlled by different players.
   - Home building and customization.
   - Community features such as chat and player-run events.
-- **Status:** In Progress
+- **Status:** Planned
 
-### 2. Map Mode Development
+### 3. Map Mode Development
 
 - **Objective:** Develop the map mode, enabling players to explore and navigate the virtual world beyond individual homes and interact with the environment.
 - **Key Features:**
@@ -20,7 +29,7 @@ Welcome to the zTSO roadmap! zTSO is an experimental reimplementation of The Sim
   - Exploration and discovery elements.
 - **Status:** Planned
 
-### 3. MMORPG Beta Release
+### 4. MMORPG Beta Release (Optional)
 
 - **Objective:** If live mode and map mode are successfully implemented and tested, consider expanding the project into a larger MMORPG release.
 - **Key Features:**
