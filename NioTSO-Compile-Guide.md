@@ -1,6 +1,6 @@
-This page walks you through the steps to compiling the entire Niotso codebase for your target platform.
+**WARNING: THIS GUIDE IS POTENITELLY OUTDATED.**
 
-No proprietary software of any kind is required.
+This page walks you through the steps to compiling the entire Niotso codebase for your target platform.
 
 ## Windows
 
@@ -45,7 +45,7 @@ git config --global core.editor notepad
 
   
 ``` bash
-git clone https://github.com/Fatbag/Niotso.git
+git clone -b niotso https://github.com/tonytins/ztso.git
 ```
 
 -   Once it's finished downloading, in the top level of the repository (where the .git folder resides), make four new folders called "\_build", "\_deps", "\_dist", and "\_docs" right next to Client, Libraries, and so on. Then you will need to download a few things. Download the **binaries** and the **dependencies** for [tar](http://gnuwin32.sourceforge.net/packages/gtar.htm) and [wget](http://gnuwin32.sourceforge.net/packages/wget.htm) from GnuWin32, and download the Windows binary for xzdec from the [XZ Utils](http://tukaani.org/xz/) homepage; extract just the exes and dlls into the \_deps folder.
@@ -114,8 +114,8 @@ Every one of these packages is required; if one is missing, look it up or compil
 -   Make your "niotso git" directory somewhere, cd into it, clone the repository, and then in the top level of the repository (where the .git folder resides), make four new folders called "\_build", "\_deps", "\_dist", and "\_docs" right next to Client, Libraries, and so on.
 
 ``` bash
-git clone https://github.com/Fatbag/Niotso.git
-cd Niotso
+git clone -b niotso https://github.com/tonytins/ztso.git
+cd ztso
 mkdir _build
 mkdir _deps
 mkdir _dist
@@ -174,8 +174,8 @@ Note that on Fedora, libmpg123 requires the [RPMFusion](http://rpmfusion.org/) f
 -   Make your "niotso git" directory somewhere, cd into it, clone the repository, and then in the top level of the repository (where the .git folder resides), make three new folders called "\_build", "\_dist", and "\_docs" right next to Client, Libraries, and so on.
 
 ``` bash
-git clone https://github.com/Fatbag/Niotso.git
-cd Niotso
+git clone -b niotso https://github.com/tonytins/ztso.git
+cd ztso
 mkdir _build
 mkdir _dist
 mkdir _docs
