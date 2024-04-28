@@ -1,6 +1,4 @@
-**WARNING: THIS GUIDE IS POTENITELLY OUTDATED.**
-
-This page walks you through the steps to compiling the entire Niotso codebase for your target platform.
+While the original NioTSO codebase has been deprecated, this is here for archival reasons or wish to attempt to build the code.
 
 ## Windows
 
