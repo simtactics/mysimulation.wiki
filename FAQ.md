@@ -2,7 +2,11 @@ Welcome to the zTSO Frequently Asked Questions (FAQ) page!
 
 ## Why not just refactor FreeSO's code base?
 
-Refactoring FreeSO's code base has been attempted multiple times. However, the complexity of the codebase, coupled with the lack of API documentation and maintenance instructions for both the server and client, poses significant challenges. Additionally, some server operators are unfamiliar with the MPL 2.0 license and have not released their modifications, further complicating the process. Finally, while FreeSO can run on Unix-based systems through Mono, it faces challenges on newer ARM-based desktops or systems with hardened security, restricting gameplay primarily to Windows environments.
+Refactoring FreeSO's code base has been attempted multiple times in the past. However, FreeSO's code is complex and monolithic, making it challenging to refactor. Additionally, it has numerous dependencies tied to Windows, which may not be the primary desktop environment for some developers. Despite providing instructions for setting up servers and building clients, the actual code documentation is sparse. Furthermore, there is limited acknowledgment or support for other servers within the project, raising concerns about its openness. Moreover, the frequency of news and updates for the project has decreased over time.
+
+## Does zTSO plan to be compatible with FreeSO?
+
+zTSO aims to achieve a degree of compatibility with FreeSO. It will utilize FreeSO's API and publicly documented Data Definitions, along with the available source code as a reference. However, achieving gameplay-level compatibility with a FreeSO-compatible server is challenging due to the tight integration of the game's AI with both the client and server implementations. As such, complete compatibility may be difficult, if not impossible, to achieve.
 
 ## Why NioTSO?
 
