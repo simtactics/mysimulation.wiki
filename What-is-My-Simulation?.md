@@ -1,0 +1,9 @@
+My Simulation is a reimplementation of The Sims Online, built on the Raylib game engine and written in Zig. It leverages NioTSO's core libraries and FreeSO's API for server account and world management. With a focus on scalability, My Simulation offers both isolated peer-to-peer (P2P) sessions, known as "lot servers", and MMORPG-style gameplay in "city server mode".
+
+## Origin of the Name
+
+The name "My Simulation" has an interesting backstory. Originally, it was a short-lived RPG forum created by Gaby, a friend of Tony Bark. This forum utilized elements from Sims 2's Create-A-Sim (CAS) feature to allow users to create customizable avatars, similar to Gaia Online. After facing financial difficulties, Gaby handed over the forum to Tony Bark, who struggled to maintain it financially, particularly as he had just turned 18 at the time. Despite the forum's closure, Bark retained some of the original assets and screenshots, and the name "My Simulation" today pays homage to this early project.
+
+## MyLand
+
+Some FreeSO-compatible servers use the name "MyLand", which originated from FreeSO's 2017 April Fools' update (commit 23ee900). This update was intended to mock a previous version of My Simulation, which was based on FreeSO's code. Tony Bark had been removed from the community for sharing a screenshot with banned individuals, and the April Fools' joke portrayed him as a stereotypical "Mary Sue" character, strict about copyright issues. However, Bark is actually quite permissive with his own work and only requests that My Simulation be licensed under the GPL license to preserve The Sims' legacy. Although the blog post related to the April Fools' joke was removed, remnants of it still exist in some FreeSO-compatible servers, unaware of the true context behind the name.
