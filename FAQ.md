@@ -1,12 +1,12 @@
-Welcome to the zTSO Frequently Asked Questions (FAQ) page!
+Welcome to the My Simulation Frequently Asked Questions (FAQ) page!
 
 ## Why not just refactor FreeSO's code base?
 
 Refactoring FreeSO's code base has been attempted multiple times in the past. However, FreeSO's code is complex and monolithic, making it challenging to refactor. Additionally, it has numerous dependencies tied to Windows, which may not be the primary desktop environment for some developers. Despite providing instructions for setting up servers and building clients, the actual code documentation is sparse. Furthermore, there is limited acknowledgment or support for other servers within the project, raising concerns about its openness. Moreover, the frequency of news and updates for the project has decreased over time.
 
-## Does zTSO plan to be compatible with FreeSO?
+## Does My Simulation plan to be compatible with FreeSO?
 
-zTSO aims to achieve a degree of compatibility with FreeSO. It will utilize FreeSO's API and publicly documented Data Definitions, along with the available source code as a reference. However, achieving gameplay-level compatibility with a FreeSO-compatible server is challenging due to the tight integration of the game's AI with both the client and server implementations. As such, complete compatibility may be difficult, if not impossible, to achieve.
+My Simulation aims to achieve a degree of compatibility with FreeSO. It will utilize FreeSO's API and publicly documented Data Definitions, along with the available source code as a reference. However, achieving gameplay-level compatibility with a FreeSO-compatible server is challenging due to the tight integration of the game's AI with both the client and server implementations. As such, complete compatibility may be difficult, if not impossible, to achieve.
 
 ## Why NioTSO?
 
@@ -15,7 +15,7 @@ Despite being abandoned, NioTSO's codebase has been thoroughly tested during its
 
 ## How far did NioTSO get?
 
-NioTSO made significant progress, primarily focusing on core libraries and tools for understanding the game's file interactions. However, development halted at the loading screen for the client, with work on the user interface being a major sticking point. Despite this, the core libraries are essentially complete, and the tools developed provide invaluable insights into the game's workings. This foundational work lays the groundwork for the potential of zTSO to succeed.
+NioTSO made significant progress, primarily focusing on core libraries and tools for understanding the game's file interactions. However, development halted at the loading screen for the client, with work on the user interface being a major sticking point. Despite this, the core libraries are essentially complete, and the tools developed provide invaluable insights into the game's workings. This foundational work lays the groundwork for the potential of My Simulation to succeed.
 
 ## But doesn't FreeSO have similar tools?
 
