@@ -1,5 +1,3 @@
-# IFF
-
 **Ported over from [NioTSO Wiki](http://wiki.niotso.org/IFF)**
 
 **Interchange File Format** (**IFF**) is a chunk-based file format for binary resource data intended to promote a common model for store and use by an executable.
